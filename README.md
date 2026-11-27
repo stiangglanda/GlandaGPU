@@ -19,7 +19,7 @@ The GlandaGPU project also includes software components used for development and
 ### Linux Device Driver
 
 A fork of the Linux kernel containing the GlandaGPU platform / DRM driver implementation.  
-[Linux Device Driver](https://github.com/stiangglanda/linux/tree/master/drivers/gpu/drm/glandagpu)
+[Linux Device Driver](https://github.com/stiangglanda/linux/blob/master/drivers/gpu/drm/tiny/glandagpu.c)
 
 ### QEMU Device Model
 
